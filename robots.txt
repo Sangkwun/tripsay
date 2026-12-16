@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://tripsay.app/sitemap.xml

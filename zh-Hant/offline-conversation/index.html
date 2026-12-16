@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>離線翻譯 App 實測：iPhone 開飛航模式，能跟日本店員對話嗎？</title>
+<meta name="description" content="去日本沒有網路，翻譯 App 還能對話嗎？整理 Apple 翻譯、Google 翻譯、Papago、VoiceTra 官方說明的離線功能，並開飛航模式實測我們開發的 Tripsay，列出翻錯的地方和出發前要下載的語言。">
+<link rel="canonical" href="https://tripsay.app/zh-Hant/offline-conversation/">
+<meta property="og:type" content="article"><meta property="og:title" content="離線翻譯 App 實測：iPhone 開飛航模式，能跟日本店員對話嗎？"><meta property="og:url" content="https://tripsay.app/zh-Hant/offline-conversation/"><meta property="og:image" content="https://tripsay.app/zh-Hant/offline-conversation/airplane.jpg">
+<link rel="stylesheet" href="../../style.css"></head><body class="article">
+<header><a href="../">Tripsay</a></header>
+<nav><a href="../">中文首頁</a><a href="../../support/">支援（英文、韓文）</a></nav>
+<h1>離線翻譯 App 實測：iPhone 開飛航模式，能跟日本店員對話嗎？</h1>
+<p class="muted">2026 年 12 月 16 日測試。這篇文章由翻譯 App「Tripsay」的開發者 Darak 撰寫，Tripsay 翻錯的地方也寫在裡面。</p>
+<p>在日本沒開漫遊，或是走到山上、地下室收不到訊號，翻譯 App 還能不能幫你跟店員對話？答案要看是哪一個 App：有的完全不能離線使用，有的只說明文字可以離線翻譯。我們查了各 App 的官方說明，再把 iPhone 切換成飛航模式，實際測試自己開發的 Tripsay。</p>
+
+<h2>先講結論</h2>
+<ul>
+<li>只要 App 有支援，沒有網路也能翻譯對話。前提是趁有網路的時候，先下載好你要用的兩種語言。</li>
+<li>最先該試的是 Apple 的「翻譯」App。它免費，Apple 也說明只要下載好語言，離線時也能使用「對話」。不過這次我們沒有實測它。</li>
+<li>我們的 Tripsay 在飛航模式下，可以翻譯中文（台灣）和日文的對話。簡短的一來一往大多翻得出來。不過，很短的回答、菜名，以及又長又快的說明，有些會翻錯。</li>
+</ul>
+
+<h2>各 App 離線時能做什麼</h2>
+<table>
+<thead><tr><th>App</th><th>文字</th><th>對話</th></tr></thead>
+<tbody>
+<tr><td>翻譯（Apple）</td><td>可以</td><td>可以（Apple 的說明）</td></tr>
+<tr><td>Google 翻譯</td><td>可以</td><td>說明沒有提到</td></tr>
+<tr><td>Papago</td><td>可以</td><td>說明沒有提到</td></tr>
+<tr><td>VoiceTra</td><td>不行</td><td>不行</td></tr>
+<tr><td>Tripsay</td><td>沒有這個功能</td><td>可以</td></tr>
+</tbody></table>
+<p>依據如下：</p>
+<ul>
+<li><b>翻譯（Apple）</b><br><a href="https://support.apple.com/zh-tw/guide/iphone/iphd74cb450f/26/ios/26">iPhone 使用手冊</a>：「當你沒有連線到網際網路或已開啟『裝置端模式』時，『對話』可搭配已下載的語言使用」</li>
+<li><b>Google 翻譯</b><br>App Store 說明：「不必上網也能翻譯」。<a href="https://support.google.com/translate/answer/6142473?hl=zh-Hant&amp;co=GENIE.Platform%3DiOS">官方說明</a>寫「即便無法連上網路，您也能照常使用翻譯功能」，但沒有提到對話功能</li>
+<li><b>Papago</b><br>App Store 說明（英文）：「Use text translation even without an internet connection」，只提到文字</li>
+<li><b>VoiceTra</b><br><a href="https://voicetra.nict.go.jp/faq.html">官方常見問題（日文）</a>：<span lang="ja">「オフラインでのご利用はできません」</span>（無法離線使用）</li>
+<li><b>Tripsay</b><br>下面的飛航模式測試</li>
+</ul>
+<p class="muted">以上是 2026 年 12 月 16 日查閱台灣 App Store 說明和官方說明頁的整理。我們在飛航模式下實際測試的只有 Tripsay。</p>
+
+<h2>測試方法</h2>
+<p>我們把 iPhone 13 mini（iOS 27.0）切換成飛航模式，Wi-Fi 也關掉，讓 Tripsay 聽一段從入座到結帳的餐廳對話。客人說中文，店員說日文，雙方輪流說了 30 次。點的是紅燒肉、糖醋里肌等中式料理，這次沒有測試日本料理的菜名。</p>
+<p>聲音是合成語音，沒有從喇叭播放，而是直接把音檔送進 App。因此這次的結果不包含環境噪音和麥克風的影響。在真正的店裡，聽錯的情形可能更多。</p>
+
+<h2>結果</h2>
+<p>雙方一共說了 30 次，畫面上每次都出現了翻譯。其中 28 次語言認對，也翻出了一半以上的意思（由 AI 判定）。有部分錯誤的翻譯也算在這 28 次裡，例如店員將近一分半鐘的介紹，菜名和一些細節就翻錯了。</p>
+<figure><img src="airplane.jpg" width="320" height="693" alt="飛航模式下，Tripsay 在 iPhone 上翻譯中文和日文對話的畫面" loading="lazy"><figcaption>同一天在飛航模式下，重播同一段對話時的畫面。大字是翻譯，小字是 App 聽到的內容，淺綠色底的是店員說的話。「不能放辣椒」的原意是「不會放辣椒」。</figcaption></figure>
+<p>翻得好的例子：</p>
+<div class="scroll"><table>
+<thead><tr><th>說的話</th><th>畫面上的翻譯</th></tr></thead>
+<tbody>
+<tr><td>請給我一壺茶，要熱的。</td><td lang="ja">熱いお茶を一壺ください。</td></tr>
+<tr><td>還有，請不要放香菜。</td><td lang="ja">また、パクチーは入れないでください。</td></tr>
+<tr><td lang="ja">はい、パクチーは抜きますね。20分ほどかかります。</td><td>好的，不放香菜了。 需要20分鐘左右。</td></tr>
+</tbody></table></div>
+
+<h2>翻錯的地方</h2>
+<h3>很短的回答</h3>
+<p>回答人數時說的「兩位」，App 當成日文，聽成<span lang="ja">「ヤンウェイ」</span>，翻成「揚威」。最保險的是用手指比，也可以試著說完整一點，例如「我們兩個人」。</p>
+<h3>菜名</h3>
+<p>店員用日文覆誦「紅燒肉、糖醋里肌」時，App 聽成<span lang="ja">「本坊焼肉、糖すりせ」</span>，翻出來是「本坊烤肉、糖末」。點菜時直接指著菜單最準。</p>
+<h3>又長又快的說明</h3>
+<p>店員幾乎沒有停頓、連續介紹菜色將近一分半鐘時，翻譯會在句子中間斷開。<span lang="ja">「ご飯を2膳」</span>（兩碗飯）翻成「兩頓飯」，<span lang="ja">「辛い」</span>（辣）有一次翻成「難受」。價格和份量，請對方指著菜單或用計算機打給你看。</p>
+<h3>客套話</h3>
+<p>客人說「我決定了」之後，店員回<span lang="ja">「はい、どうぞ」</span>，意思是「請說」，App 卻翻成「好的，請進」。遇到跟場面對不上的翻譯，先看對方的動作。</p>
+
+<h2>出發前要做的事</h2>
+<ol>
+<li><b>下載兩種語言。</b>連上 Wi-Fi，下載中文和日文。Apple 的「翻譯」要到<a href="https://support.apple.com/zh-tw/guide/iphone/iphddb6e7264/27/ios/27">「設定」→「App」→「翻譯」→「語言」</a>下載。在 Tripsay 裡，語言按鈕上如果有向下的箭頭，就表示語言套件還沒下載。</li>
+<li><b>確認剩餘空間。</b>iPhone 的翻譯資料不小。我們下載荷蘭文和俄文時，每種語言讓可用空間少了大約 0.6 到 0.7 GB。這只是翻譯用的資料，語音辨識的資料沒有算在內。</li>
+<li><b>在家裡開飛航模式試一次。</b>Wi-Fi 也關掉，講一句話。翻譯有出來就準備好了。</li>
+<li><b>最後用旅途中要用的組合再確認一次。</b>如果你在 Tripsay 試過好幾種語言，請切回中文和日文，再做一次同樣的確認。我們遇過換了別的語言之後，原本的語言需要重新下載。</li>
+<li><b>另外準備相機翻譯。</b>Tripsay 看不懂菜單和招牌。Apple 的「翻譯」和 Google 翻譯都有相機翻譯，Google 的官方說明也寫到，下載語言後就能用鏡頭翻譯。出發前請同樣在飛航模式下試過。</li>
+</ol>
+
+<h2>什麼時候不適合用 Tripsay</h2>
+<ul>
+<li>要看菜單或招牌的時候。Tripsay 沒有相機翻譯。</li>
+<li>想把翻譯唸給對方聽的時候。翻譯只會顯示成文字，不會唸出來。</li>
+<li>講到過敏或用藥的時候。在另一次加入旁人說話聲的測試裡，店員說<span lang="ja">「パクチーは抜きますね」</span>（香菜會拿掉），App 聽成<span lang="ja">「できますね」</span>，翻成「香菜可以做」，聽起來反而像是會放香菜。跟身體有關的事，請準備一張寫好日文的紙條。</li>
+<li>用的不是 iPhone，或 iOS 版本低於 26.4 的時候。</li>
+</ul>
+
+<h2>常見問題</h2>
+<h3>離線時翻譯品質會變差嗎？</h3>
+<p>Tripsay 不會。就算連得上網路，辨識和翻譯也都在 iPhone 裡進行。我們連上 Wi-Fi，把同一段對話再播放一次，飛航模式時出現的 49 行裡，有 46 行聽到的內容和翻譯都一模一樣。其他 App 沒有測試。</p>
+<h3>每講一句都要按按鈕嗎？</h3>
+<p>不用，Tripsay 只要在開始時點一下「開始聆聽」。把 iPhone 放在兩人中間，它會分辨每句話是哪一種語言，把雙方的話顯示在同一個畫面上。Apple 的「翻譯」也有不必按麥克風按鈕的「自動翻譯」。</p>
+<h3>要付費嗎？</h3>
+<p>Tripsay 可以免費使用，沒有時間限制。App 會顯示廣告，購買一次「移除廣告」之後就不再顯示。</p>
+<h3>支援哪些語言？</h3>
+<p>中文（繁體、簡體）、日文、韓文、英文、越南文、泰文、德文、西班牙文、法文、義大利文、葡萄牙文、印地文，共 13 種，從中選兩種使用。不支援廣東話。</p>
+
+<div class="get">
+<p>Tripsay 的語音辨識和翻譯都在 iPhone 上完成。</p>
+<a href="https://apps.apple.com/app/apple-store/id6829420894?pt=123236498&amp;ct=web-zh-offline&amp;mt=8"><img src="../../badges/app-store-zh-tw.svg" alt="在 App Store 下載"></a>
+</div>
+<p class="muted">© 2026 Darak</p>
+</body></html>
