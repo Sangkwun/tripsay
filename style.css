@@ -28,3 +28,5 @@ figcaption { color: var(--muted); font-size: 15px; margin-top: 8px; }
 .stores { display: flex; flex-wrap: wrap; gap: 14px; }
 .get img { height: 48px; width: auto; display: block; }
 .get p { margin: 0 0 10px; }
+.shots { display: flex; flex-wrap: wrap; gap: 24px; margin: 24px 0; }
+.shots figure { margin: 0; width: 320px; max-width: 100%; }

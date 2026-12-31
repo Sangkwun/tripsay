@@ -1,6 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 <url><loc>https://tripsay.app/</loc></url>
+<url><loc>https://tripsay.app/offline-conversation/</loc></url>
+<url><loc>https://tripsay.app/ko/</loc></url>
+<url><loc>https://tripsay.app/ko/offline-conversation/</loc></url>
 <url><loc>https://tripsay.app/ja/</loc></url>
 <url><loc>https://tripsay.app/ja/offline-conversation/</loc></url>
 <url><loc>https://tripsay.app/ja/taiwan/</loc></url>
