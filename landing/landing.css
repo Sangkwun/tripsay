@@ -142,6 +142,7 @@ footer span { padding: 6px 0; }
 h1 .wide { display: none; }
 :lang(zh-Hant) h1 { font-size: clamp(40px, 11.8vw, 76px); line-height: 1.14; }
 :lang(ja) h2, :lang(zh-Hant) h2 { line-height: 1.24; }
+:lang(ko) .n b { font-size: clamp(74px, 20.8vw, 84px); }
 :lang(ja) .n b, :lang(zh-Hant) .n b { line-height: 1.12; font-size: clamp(76px, 22vw, 92px); }
 
 @media (min-width: 960px) {
@@ -170,6 +171,7 @@ h1 .wide { display: none; }
   .shot { width: min(460px, 100%); }
   .sky { height: 340px; }
   :lang(ja) h2 { font-size: min(50px, 4.6vw); }
+  :lang(ko) .n b { font-size: min(96px, 8vw); }
   :lang(ja) .n b, :lang(zh-Hant) .n b { font-size: 112px; }
   .know h2, :lang(ja) .know h2 { font-size: 38px; }
   .end { min-height: 560px; padding: 120px 0 150px; }
