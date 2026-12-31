@@ -4,25 +4,55 @@
 <meta name="description" content="スマートフォンを2人の間に置いて一度ボタンを押すと、どちらの言語で話したかを聞き分けて翻訳します。聞き取りも翻訳もスマートフォンの中で行うので、機内モードでも使えます。13言語対応、時間制限なしで無料です。">
 <link rel="canonical" href="https://tripsay.app/ja/">
 <link rel="alternate" hreflang="en" href="https://tripsay.app/"><link rel="alternate" hreflang="ko" href="https://tripsay.app/ko/"><link rel="alternate" hreflang="ja" href="https://tripsay.app/ja/"><link rel="alternate" hreflang="zh-Hant" href="https://tripsay.app/zh-Hant/"><link rel="alternate" hreflang="x-default" href="https://tripsay.app/">
-<link rel="stylesheet" href="../style.css"></head><body class="article">
-<header><a href="./">Tripsay</a></header>
-<nav><a href="../support/">サポート（英語・韓国語）</a><a href="../privacy/">プライバシー（英語・韓国語）</a><a href="../" lang="en">English</a><a href="../ko/" lang="ko">한국어</a></nav>
-<h1>スマホを置いたまま、2人で話せます。</h1>
-<p>Tripsayは、言葉の通じない相手と向かい合って話すための通訳アプリです。スマートフォンを2人の間に置き、「聞き取りを開始」を一度押します。あとは、どちらの言語で話したかをアプリが聞き分けて、2人の言葉を訳して、1つの画面に表示します。</p>
-<ul>
-<li>聞き取りも翻訳もスマートフォンの中で行います。Tripsayは会話をサーバーに送りません。</li>
-<li>言語パックをダウンロードしておけば、ローミングなしでも、機内モードでも使えます。</li>
-<li>日本語、韓国語、英語、中国語など13言語から2つを選びます。</li>
-<li>時間制限なしで無料です。広告が出ますが、「広告を削除」を一度購入すると消えます。</li>
-<li>騒がしい場所や、とても短い返事では、聞き逃したり聞き間違えたりすることがあります。</li>
-<li>訳は文字で表示し、読み上げはしません。</li>
-<li>iOS 26.4以降のiPhoneか、Android 14以降のスマートフォンで使えます。Androidでは、機種によって聞き取れない言語があります。Tripsayを使えない機種もあります。</li>
+<meta name="theme-color" content="#FFB627">
+<link rel="preload" href="../landing/heading-ja.woff2" as="font" type="font/woff2" crossorigin>
+<style>@font-face{font-family:Heading;font-weight:800;src:url(../landing/heading-ja.woff2) format("woff2");font-display:swap}
+.heard,.got{background-image:url(../landing/ja-rows.webp)}</style>
+<link rel="stylesheet" href="../landing/landing.css"><script>document.documentElement.classList.add("plays")</script><script src="../landing/landing.js" defer></script></head><body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="white" viewBox="-60 340 520 700" overflow="visible"><g fill="#0B6E5A"><path fill="#FFFFFF" d="M0 427.2 C50.12 377.08 116.19 348 187.5 348 C307.91 348 412.1 440.54 412.1 562 C412.1 621.2 384.94 675.15 341.35 713.95 C421.19 761.86 451.2 857.13 451.2 944 C451.2 972.41 448.18 996.36 442.1 1024 C379 1311 -115 1321 -115 950 Q-115 792 -28 711 C-119 628 -86 513.2 0 427.2Z"/> <path d="M242.5 523.33 C260.83 523.33 269.19 549.28 269.19 563.5 C269.19 575.15 263.43 591.52 248.5 591.52 C230.4 591.52 222.07 565.63 222.07 551.5 C222.07 539.99 228.19 523.33 242.5 523.33Z"/> <path d="M357.5 500.17 C373.65 500.17 379.01 525.1 379.01 536.5 C379.01 545.48 374.65 560.96 362.5 560.96 C346.8 560.96 341.03 536.83 341.03 525.5 C341.03 516.42 344.99 500.17 357.5 500.17Z"/> <path class="smile" d="M284.5 604.7 C273.1 597.1 282.2 579.1 295.7 586.6 C308.4 594.9 324 592.6 329.8 578.1 C334.7 565.1 354.3 572.3 349.6 586.2 C340.5 613.7 306.2 620 284.5 604.7Z"/></g></symbol><symbol id="yellow" viewBox="-60 340 520 700" overflow="visible"><g fill="#0B6E5A"><path fill="#FFB627" d="M0 428 C51.12 376.88 114.96 347.9 188 347.9 C308.75 347.9 412.9 440.03 412.9 562 C412.9 621.17 385.56 675.83 342 714.6 C421.23 762.14 451.7 857.71 451.7 944 C451.7 970.89 448.58 997.75 442.8 1024 C379 1311 -115 1321 -115 950 Q-115 792 -28 711 C-119 628 -86 514 0 428Z"/> <path d="M242.5 523.09 C261.48 523.09 269.69 547.94 269.69 562.5 C269.69 573.79 264.33 591.55 249.5 591.55 C229.97 591.55 222.29 565.3 222.29 550.5 C222.29 539.73 228.94 523.09 242.5 523.09Z"/> <path d="M358.5 499.99 C374.17 499.99 379.5 525.52 379.5 536.5 C379.5 545.5 374.7 561.03 362.5 561.03 C347.17 561.03 341.2 536.78 341.2 525.5 C341.2 516.08 345.46 499.99 358.5 499.99Z"/> <path class="smile" d="M289.3 604.8 C277.1 597.2 288.7 579 300.5 586.7 C313.6 595.3 327.6 592.1 333.8 577.9 C339.6 564.4 358.5 573.2 353.1 586.2 C343.6 613.9 311.5 620 289.3 604.8Z"/></g></symbol><symbol id="plane" viewBox="-100 -112 200 216"><path fill="currentColor" d="M-14 -28 L-14 -78 C-14 -110 14 -110 14 -78 L14 -28 L90 22 Q97 27 97 36 L97 47 Q97 53 91 51 L14 26 L11 70 L39 89 L39 102 L0 93 L-39 102 L-39 89 L-11 70 L-14 26 L-91 51 Q-97 53 -97 47 L-97 36 Q-97 27 -90 22Z"/></symbol><symbol id="star" viewBox="-50 -50 100 100"><path fill="currentColor" d="M0 -50 Q6 -7 46 0 Q6 6 0 50 Q-6 6 -46 0 Q-6 -7 0 -50Z"/></symbol><symbol id="say" viewBox="-60 -112 122 112"><g fill="currentColor"><path d="M-13 -10 L-42 -51 Q-51 -65 -39 -71 Q-27 -78 -23 -61 L-9 -13Q-8 -8 -13 -10Z"/><path d="M-4 -18 L-10 -93 Q-10 -110 5 -108 Q20 -106 15 -89 L2 -18Q-1 -10 -4 -18Z"/><path d="M9 -12 L29 -56 Q36 -69 48 -62 Q57 -54 47 -44 L14 -9Q8 -3 9 -12Z"/></g></symbol></svg>
+<section class="hero"><header><a class="logo" href="./"><img src="../landing/wordmark.svg" alt="Tripsay" width="103" height="30"></a><nav><a href="#more">読みもの</a><a class="get" href="#get">Tripsayを入手</a></nav></header>
+<div class="in"><div class="txt"><h1>スマホを<br class="wide">置いたまま、<br>2人で話せます。</h1>
+<p>Tripsayは、言葉の通じない2人のための通訳アプリです。一度押せば、聞き取りと翻訳が続きます。インターネットがなくても使えます。</p>
+<div class="stores"><a href="https://apps.apple.com/app/apple-store/id6829420894?pt=123236498&amp;ct=web-ja-top&amp;mt=8"><img src="../badges/app-store-ja-jp.svg" alt="App Storeからダウンロード"></a><a href="https://play.google.com/store/apps/details?id=com.darak.travelinterpreter&amp;referrer=utm_source%3Dtripsay.app%26utm_medium%3Dweb%26utm_campaign%3Dweb-ja-top"><img src="../badges/google-play-ja-jp.png" alt="Google Playで手に入れよう"></a></div></div>
+<div class="stage"><div class="card" role="img" aria-label="機内モードのiPhoneで動くTripsayの画面。韓国語と日本語の会話が1行ずつ訳されて表示されます。"><div class="screen"><div class="talk"><div class="turn them" style="--y:0;--t:180;--s:91"><div class="heard"></div><div class="dots"><i></i><i></i><i></i></div><div class="got"></div></div><div class="turn me" style="--y:302;--t:107;--s:89"><div class="heard"></div><div class="dots"><i></i><i></i><i></i></div><div class="got"></div></div><div class="turn them" style="--y:531;--t:180;--s:91"><div class="heard"></div><div class="dots"><i></i><i></i><i></i></div><div class="got"></div></div><div class="turn me" style="--y:833;--t:106;--s:90"><div class="heard"></div><div class="dots"><i></i><i></i><i></i></div><div class="got"></div></div><div class="turn them" style="--y:1062;--t:180;--s:91"><div class="heard"></div><div class="dots"><i></i><i></i><i></i></div><div class="got"></div></div><div class="turn me" style="--y:1364;--t:107;--s:90"><div class="heard"></div><div class="dots"><i></i><i></i><i></i></div><div class="got"></div></div><div class="wait"><i></i><i></i><i></i></div></div><img class="top" src="../landing/ja-top.webp" width="750" height="200" alt=""><img class="foot" src="../landing/ja-foot.webp" width="750" height="350" alt=""></div></div><div class="duo" aria-hidden="true"><div class="them"><svg class="say"><use href="#say"/></svg><svg class="body"><use href="#yellow"/></svg></div><div class="me"><svg class="say"><use href="#say"/></svg><svg class="body"><use href="#white"/></svg></div></div></div></div>
+<svg class="hill" viewBox="0 0 1440 220" preserveAspectRatio="none" aria-hidden="true"><path fill="#0B6E5A" d="M0 128 C190 178 420 150 640 84 S1130 -20 1440 34 V221 H0Z"/></svg></section>
+<main>
+<section class="nums"><div class="in">
+<div><p class="n"><b>1回</b>押すだけ</p><p>スマホを2人の間に置いて「聞き取りを開始」を押します。話すたびに押す必要はありません。</p></div>
+<div><p class="n"><b>圏外</b>でも通訳</p><p>言語パックを先にダウンロードしておけば、機内モードでも、ローミングなしでも使えます。</p></div>
+<div><p class="n"><b>13</b>言語に対応</p><p>2つ選べば、どちらの言語かをアプリが聞き分け、2人の言葉を訳して1つの画面に表示します。</p></div>
+</div></section>
+<section class="use"><div class="in"><h2>こんなときに</h2><div class="trio" tabindex="0" role="group" aria-label="こんなときに">
+<figure><img src="../landing/table-seoul-ja.jpg" width="800" height="1000" alt="" loading="lazy"><figcaption><b>食堂で</b> 注文も、質問も、お店の人の話も。</figcaption></figure>
+<figure><img src="../landing/market.jpg" width="717" height="896" alt="" loading="lazy"><figcaption><b>市場で</b> 両手でマンゴーを選びながら話せます。</figcaption></figure>
+<figure><img src="../landing/hut.jpg" width="717" height="896" alt="" loading="lazy"><figcaption><b>山小屋で</b> 電波が届かなくても通訳します。</figcaption></figure>
+</div></div></section>
+<section class="feat mint"><div class="in"><div class="txt"><h2>長い説明も<br>最後まで聞きます。</h2>
+<p>切れ目なく続く話は何行かに分けて、そのつど訳します。下の小さな文字はアプリが聞き取った言葉なので、聞き間違いがないか確かめられます。</p></div><div class="shot"><img src="../landing/ja-long.webp" width="840" height="1006" alt="メニューの長い説明が、何行かに分かれて訳された画面" loading="lazy"></div></div></section>
+<section class="feat sun"><div class="in"><div class="txt"><h2>地図の上に<br>翻訳が出ます。</h2>
+<p>iPhoneでは、聞き取り中に地図やメニューの写真を開くと、最新の翻訳が小さなウインドウで上に表示されます。</p></div><div class="shot"><img src="../landing/ja-map.webp" width="840" height="913" alt="地図の上に最新の翻訳が大きな文字で表示された画面" loading="lazy"></div></div></section>
+<section class="feat green"><div class="in"><div class="txt"><h2>電波がなくても<br>大丈夫です。</h2>
+<p>聞き取りも翻訳もスマートフォンの中で行います。Tripsayは会話をサーバーに送りません。</p></div><div class="sky" aria-hidden="true"><svg class="route" viewBox="0 0 520 300"><path d="M-10 250 C90 170 190 210 220 260 C250 312 330 300 320 240 C310 190 230 210 270 270 C330 330 430 200 530 60"/></svg><svg class="plane"><use href="#plane"/></svg><svg class="star"><use href="#star"/></svg><svg class="star small"><use href="#star"/></svg></div></div></section>
+<section class="langs"><div class="in"><h2>13言語から<br>2つ選ぶだけ。</h2><ul>
+<li lang="en">English</li><li lang="ko">한국어</li><li lang="ja">日本語</li><li lang="zh-Hans">简体中文</li><li lang="zh-Hant">繁體中文</li><li lang="es">Español</li><li lang="fr">Français</li><li lang="de">Deutsch</li><li lang="it">Italiano</li><li lang="pt">Português</li><li lang="vi">Tiếng&nbsp;Việt</li><li lang="th">ไทย</li><li lang="hi">हिन्दी</li>
 </ul>
-<div class="get"><div class="stores"><a href="https://apps.apple.com/app/apple-store/id6829420894?pt=123236498&amp;ct=web-ja-top&amp;mt=8"><img src="../badges/app-store-ja-jp.svg" alt="App Storeからダウンロード"></a><a href="https://play.google.com/store/apps/details?id=com.darak.travelinterpreter&amp;referrer=utm_source%3Dtripsay.app%26utm_medium%3Dweb%26utm_campaign%3Dweb-ja-top"><img src="../badges/google-play-ja-jp.png" alt="Google Playで手に入れよう"></a></div></div>
-<figure><img src="offline-conversation/airplane.jpg" width="320" height="693" alt="Tripsayが韓国語と日本語の会話を訳している画面"><figcaption>機内モードのiPhoneで、韓国語と日本語の会話を訳したときの画面です。</figcaption></figure>
-<h2>読みもの</h2>
-<ul><li><a href="offline-conversation/">翻訳アプリはオフラインで会話できる？iPhone用5アプリを調べた結果</a></li>
-<li><a href="taiwan/">台湾旅行の翻訳アプリの選び方と、店員によく聞かれる中国語</a></li>
-<li><a href="korea-solo/">韓国で一人ご飯、「2人前から」と言われたら？店員の返事と韓国語</a></li></ul>
-<p class="muted">© 2026 Darak</p>
+<p>日本語、韓国語、英語、中国語（簡体字・繁体字）、ベトナム語、タイ語、スペイン語、フランス語、ドイツ語、イタリア語、ポルトガル語、ヒンディー語です。</p></div></section>
+<section class="price"><div class="in"><h2>時間制限なしで無料。</h2>
+<p>画面の下に小さな広告が出ます。聞き取りを止めたあとに、全画面の広告が出ることもあります。「広告を削除」を一度購入すると、どちらも消えます。</p></div></section>
+<section class="know"><div class="in"><h2>知っておいてください</h2><ul>
+<li>訳は文字で表示し、読み上げはしません。メニューや看板をカメラで訳す機能もありません。</li>
+<li>騒がしい場所や、とても短い返事では、聞き逃したり聞き間違えたりすることがあります。</li>
+<li>iOS 26.4以降のiPhoneか、Android 14以降のスマートフォンで使えます。</li>
+<li>Androidでは、機種によって聞き取れない言語があります。Tripsayを使えない機種もあるので、旅行の前に一度試してください。</li>
+<li>Androidでは、話している間はTripsayを画面に表示しておいてください。アプリを離れたり画面を消したりすると、聞き取りが止まります。</li>
+</ul>
+<h2 id="more">読みもの</h2>
+<div class="more"><a href="offline-conversation/">翻訳アプリはオフラインで会話できる？iPhone用5アプリを調べた結果</a>
+<a href="taiwan/">台湾旅行の翻訳アプリの選び方と、店員によく聞かれる中国語</a>
+<a href="korea-solo/">韓国で一人ご飯、「2人前から」と言われたら？店員の返事と韓国語</a></div></div></section>
+</main>
+<section class="end" id="get"><div class="in"><h2>2人の間に<br>スマホ1台。</h2>
+<div class="stores"><a href="https://apps.apple.com/app/apple-store/id6829420894?pt=123236498&amp;ct=web-ja-top&amp;mt=8"><img src="../badges/app-store-ja-jp.svg" alt="App Storeからダウンロード"></a><a href="https://play.google.com/store/apps/details?id=com.darak.travelinterpreter&amp;referrer=utm_source%3Dtripsay.app%26utm_medium%3Dweb%26utm_campaign%3Dweb-ja-top"><img src="../badges/google-play-ja-jp.png" alt="Google Playで手に入れよう"></a></div></div><div class="duo" aria-hidden="true"><div class="them"><svg class="say"><use href="#say"/></svg><svg class="body"><use href="#yellow"/></svg></div><div class="me"><svg class="say"><use href="#say"/></svg><svg class="body"><use href="#white"/></svg></div></div></section>
+<footer><div class="in"><a href="../support/">サポート（英語・韓国語）</a><a href="../privacy/">プライバシー（英語・韓国語）</a><a href="../" lang="en">English</a><a href="../ko/" lang="ko">한국어</a><a href="../zh-Hant/" lang="zh-Hant">繁體中文</a><span>© 2026 Darak</span></div></footer>
+<a class="float" href="#get">Tripsayを入手</a>
 </body></html>
